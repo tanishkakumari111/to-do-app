@@ -14,7 +14,7 @@ const bodyFont = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Neon Tasks",
+  title: "To-Do App",
   description: "A Neon-powered to-do app deployed on Vercel.",
 };
 

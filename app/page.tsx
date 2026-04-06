@@ -36,7 +36,7 @@ export default async function Home() {
     <main className="shell">
       <section className="hero">
         <p className="eyebrow">Neon + Vercel</p>
-        <h1>Keep the next task obvious.</h1>
+        <h1>To-Do App keeps the next task obvious.</h1>
         <p className="lede">
           A fast to-do app backed by Neon Postgres, built for server-rendered forms and one-click
           Vercel deployment.

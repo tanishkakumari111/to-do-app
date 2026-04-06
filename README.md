@@ -1,4 +1,4 @@
-# Neon Tasks
+# To-Do App
 
 A polished to-do app built with Next.js App Router, Neon Postgres, and server actions. It is ready for GitHub and Vercel deployment.
 
